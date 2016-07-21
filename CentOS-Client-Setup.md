@@ -18,6 +18,7 @@ bash
 https://github.com/csirtgadgets/bearded-avenger-sdk-py.git
 pip install -r requirements.txt
 pip install git+https://github.com/csirtgadgets/bearded-avenger-sdk-py
+```
                         
 Change environment variable for connection:
 bash
